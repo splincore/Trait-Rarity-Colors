@@ -18,9 +18,9 @@ namespace TraitRarityColors
 
             Listing_Standard listingStandard = new Listing_Standard();
             listingStandard.Begin(inRect);
-            listingStandard.Label("TraitRarityWarningLabel".Translate(), -1f, "TraitRarityWarningDescription".Translate());
+            //listingStandard.Label("TraitRarityWarningLabel".Translate(), -1f, "TraitRarityWarningDescription".Translate());
 
-            listingStandard.Gap(10f);
+            //listingStandard.Gap(10f);
             bool lastCustomTraitUse = traitRarityColorsModSettings.useCustomTraitTiers;
             listingStandard.CheckboxLabeled("TraitRarityCustomTierLabel".Translate(), ref traitRarityColorsModSettings.useCustomTraitTiers, "TraitRarityCustomTierDescription".Translate());
             if (lastCustomTraitUse != traitRarityColorsModSettings.useCustomTraitTiers) needsRefresh = true;
